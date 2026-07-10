@@ -1,0 +1,16 @@
+# Core
+openai>=1.0.0
+pydantic>=2.0.0
+
+# Utilities
+python-dateutil>=2.8.0
+regex>=2023.0
+
+# Optional - for full pipeline integration
+# openai-whisper>=20231117  # STT
+# fastapi>=0.100.0          # API server
+# uvicorn>=0.23.0           # ASGI server
+
+# Development
+pytest>=7.0.0
+pytest-cov>=4.0.0
